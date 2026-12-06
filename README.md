@@ -29,7 +29,7 @@
 - [Firebase data structure](#firebase-data-structure)
 - [Project structure](#project-structure)
 - [Screenshots](#screenshots)
-- [Security notes](#security-notes)
+- [Production checklist](#production-checklist)
 - [License](#license)
 
 ## About
@@ -228,9 +228,9 @@ views/
 | **Admin & building management** | |
 | <img src="https://github.com/user-attachments/assets/7c5933dd-b4f7-4e00-8c1f-b7a431efdd23" width="420" alt="Admin management"> | |
 
-## Security notes
+## Production checklist
 
-This is a student / demo project. Before deploying it publicly:
+Recommended hardening before deploying publicly:
 
 - Change the default **`admin123`** password, and remove or protect `POST /api/create-sample-admin` and `POST /api/migrate-database` — both work without login.
 - Set a strong **`SESSION_SECRET`** (a placeholder is used if it is missing) and serve the site over **HTTPS**.
