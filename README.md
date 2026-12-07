@@ -237,11 +237,11 @@ Recommended hardening before deploying publicly:
 - Never commit `.env` — it contains the Firebase service-account private key.
 - Restrict **Firebase Realtime Database rules**; the dashboard reads data from the browser with the client SDK.
 
-## License
-
-Distributed under the [ISC License](LICENSE).
-
 ## Contact
 
 - Email: shuzukochan@gmail.com
 - Issues: [GitHub Issues](https://github.com/Shuzukochan/Building-Management-Web/issues)
+
+## License
+
+Released under the [ISC License](LICENSE) · © 2024 Shuzukochan
